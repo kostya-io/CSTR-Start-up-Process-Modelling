@@ -1,4 +1,4 @@
-%% Task 2 – Dynamic simulation of CSTR (URN7 = 5, uses k4 reaction)
+%% Task 2 – Dynamic simulation of CSTR
 clear; clc; close all;
 
 %% Parameters
